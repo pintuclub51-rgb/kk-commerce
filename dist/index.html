@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KK Commerce Classes Agra | Premium Commerce Coaching</title>
+    <meta name="description" content="Master Commerce with Expert Guidance at KK Commerce Classes Agra. Quality coaching for Class 11, 12, B.Com, Accounts, and Economics in Agra.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#0EA5E9',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-4 md:px-6">
+            <nav class="flex items-center justify-between">
+                <a href="#" class="text-2xl font-extrabold text-white flex items-center">
+                    <span class="bg-white text-primary p-2 rounded-lg mr-2"><i class="fas fa-chart-line"></i></span>
+                    <span class="hidden sm:inline">KK Commerce</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8 text-white font-medium">
+                    <a href="#" class="hover:text-amber-400 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-amber-400 transition-colors">About</a>
+                    <a href="#courses" class="hover:text-amber-400 transition-colors">Courses</a>
+                    <a href="#gallery" class="hover:text-amber-400 transition-colors">Gallery</a>
+                    <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+                    <a href="#enquire" class="bg-white text-primary px-6 py-2 rounded-full font-bold hover:bg-amber-400 hover:text-white transition-all transform hover:scale-105">Enroll Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="lg:hidden text-white text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white absolute top-full left-0 w-full shadow-2xl p-6 flex flex-col space-y-4">
+            <a href="#" class="text-gray-800 font-bold hover:text-primary">Home</a>
+            <a href="#about" class="text-gray-800 font-bold hover:text-primary">About</a>
+            <a href="#courses" class="text-gray-800 font-bold hover:text-primary">Courses</a>
+            <a href="#gallery" class="text-gray-800 font-bold hover:text-primary">Gallery</a>
+            <a href="#contact" class="text-gray-800 font-bold hover:text-primary">Contact</a>
+            <a href="#enquire" class="bg-primary text-white text-center py-3 rounded-lg font-bold">Enroll Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-animated-gradient">
+        <!-- Floating Shapes -->
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+
+        <div class="container mx-auto px-4 md:px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="flex-1 text-center lg:text-left text-white" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Master Commerce with <span class="text-amber-400">Expert Guidance</span></h1>
+                    <p class="text-lg md:text-xl mb-10 opacity-90 max-w-2xl mx-auto lg:mx-0">Professional Commerce Coaching in Agra. Elevate your academic performance with KK Commerce Classes Agra.</p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4">
+                        <a href="#enquire" class="btn-glow bg-white text-primary px-8 py-4 rounded-xl font-bold flex items-center justify-center min-w-[160px]">
+                            Enroll Now
+                        </a>
+                        <a href="#courses" class="border-2 border-white/50 text-white hover:bg-white hover:text-primary px-8 py-4 rounded-xl font-bold transition-all flex items-center justify-center min-w-[160px]">
+                            View Courses
+                        </a>
+                    </div>
+                    <div class="mt-8 flex flex-wrap justify-center lg:justify-start gap-4">
+                        <a href="tel:+919152169332" class="flex items-center text-white hover:text-amber-400 transition-colors">
+                            <span class="bg-white/20 p-2 rounded-full mr-2"><i class="fas fa-phone"></i></span>
+                            Call Now
+                        </a>
+                        <a href="https://wa.me/919152169332" class="flex items-center text-white hover:text-amber-400 transition-colors">
+                            <span class="bg-white/20 p-2 rounded-full mr-2"><i class="fab fa-whatsapp"></i></span>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 relative" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-8 border-white/10">
+                        <img src="assets/images/hero.png" alt="Commerce Students" class="w-full h-auto">
+                    </div>
+                    <!-- Decorative element -->
+                    <div class="absolute -bottom-6 -right-6 lg:-bottom-12 lg:-right-12 bg-amber-400 text-white p-6 rounded-2xl shadow-xl z-20 hidden md:block">
+                        <p class="text-3xl font-bold">10+ Years</p>
+                        <p class="text-sm">Of Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="flex-1" data-aos="fade-up">
+                    <div class="image-zoom-container shadow-2xl">
+                        <img src="assets/images/studying.png" alt="Students studying" class="w-full h-auto">
+                    </div>
+                </div>
+                <div class="flex-1" data-aos="fade-left">
+                    <h2 class="text-3xl md:text-5xl font-black mb-8 text-gradient">Why KK Commerce Classes?</h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        KK Commerce Classes Agra provides expert coaching for commerce students aiming for academic excellence and strong conceptual understanding.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        The institute focuses on accounts, economics, and business studies with structured classroom teaching, practical examples, and regular tests to ensure student success.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 text-primary p-2 rounded-full mr-4">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-bold text-gray-800">Conceptual Clarity</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 text-primary p-2 rounded-full mr-4">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-bold text-gray-800">Exam Focused Approach</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 text-primary p-2 rounded-full mr-4">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span class="font-bold text-gray-800">Personalized Attention</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6 text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black mb-4" data-aos="fade-up">Our Premium <span class="text-primary">Courses</span></h2>
+            <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Tailored coaching programs designed for maximum output and deep understanding of commerce subjects.</p>
+        </div>
+        <div class="container mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                <div class="text-4xl text-primary mb-6"><i class="fas fa-user-graduate"></i></div>
+                <h3 class="text-xl font-bold mb-4">Class 11 Commerce</h3>
+                <p class="text-gray-600 mb-6">Building the foundation for your commerce journey with expert guidance.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <!-- Card 2 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                <div class="text-4xl text-secondary mb-6"><i class="fas fa-award"></i></div>
+                <h3 class="text-xl font-bold mb-4">Class 12 Commerce</h3>
+                <p class="text-gray-600 mb-6">Mastering the boards with intensive coaching and regular practice sessions.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <!-- Card 3 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                <div class="text-4xl text-amber-500 mb-6"><i class="fas fa-university"></i></div>
+                <h3 class="text-xl font-bold mb-4">B.Com Coaching</h3>
+                <p class="text-gray-600 mb-6">Advanced concepts and professional guidance for university level studies.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <!-- Card 4 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                <div class="text-4xl text-indigo-500 mb-6"><i class="fas fa-calculator"></i></div>
+                <h3 class="text-xl font-bold mb-4">Accounts Coaching</h3>
+                <p class="text-gray-600 mb-6">Practical and logic-based accounting classes for all levels.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <!-- Card 5 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                <div class="text-4xl text-emerald-500 mb-6"><i class="fas fa-chart-bar"></i></div>
+                <h3 class="text-xl font-bold mb-4">Economics Coaching</h3>
+                <p class="text-gray-600 mb-6">Deep dive into micro and macro economics with expert faculty.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <!-- Card 6 -->
+            <div class="glass-card p-8 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
+                <div class="text-4xl text-rose-500 mb-6"><i class="fas fa-briefcase"></i></div>
+                <h3 class="text-xl font-bold mb-4">Business Studies</h3>
+                <p class="text-gray-600 mb-6">Conceptual understanding of business management and practices.</p>
+                <a href="#enquire" class="text-primary font-bold hover:underline">Read More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Counter -->
+    <section id="achievements" class="py-20 bg-primary text-white">
+        <div class="container mx-auto px-4 md:px-6 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div data-aos="zoom-in" data-aos-delay="100">
+                <p class="text-4xl md:text-6xl font-black mb-2 counter" data-target="10" data-append="+">0</p>
+                <p class="text-sm md:text-lg opacity-80 uppercase tracking-widest font-bold">Years Experience</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="200">
+                <p class="text-4xl md:text-6xl font-black mb-2 counter" data-target="3000" data-append="+">0</p>
+                <p class="text-sm md:text-lg opacity-80 uppercase tracking-widest font-bold">Students Taught</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="300">
+                <p class="text-4xl md:text-6xl font-black mb-2 counter" data-target="100" data-append="%">0</p>
+                <p class="text-sm md:text-lg opacity-80 uppercase tracking-widest font-bold">Success Rate</p>
+            </div>
+            <div data-aos="zoom-in" data-aos-delay="400">
+                <p class="text-4xl md:text-6xl font-black mb-2 counter" data-target="50" data-append="+">0</p>
+                <p class="text-sm md:text-lg opacity-80 uppercase tracking-widest font-bold">Expert Batches</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="py-24 bg-white overflow-hidden">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-col lg:flex-row-reverse items-center gap-16">
+                <div class="flex-1" data-aos="fade-left">
+                    <div class="image-zoom-container shadow-2xl">
+                        <img src="assets/images/classroom.png" alt="Classroom facilities" class="w-full h-auto">
+                    </div>
+                </div>
+                <div class="flex-1" data-aos="fade-right">
+                    <h2 class="text-3xl md:text-5xl font-black mb-10 text-gradient">World Class Facilities</h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="bg-amber-400 text-white p-3 rounded-xl mr-6 mt-1 shadow-lg">
+                                <i class="fas fa-chalkboard-teacher text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Experienced Faculty</h4>
+                                <p class="text-gray-600 text-sm">Learn from the best educators in the field of commerce.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-indigo-500 text-white p-3 rounded-xl mr-6 mt-1 shadow-lg">
+                                <i class="fas fa-lightbulb text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Concept Based Teaching</h4>
+                                <p class="text-gray-600 text-sm">We focus on "Why" and "How" rather than just rote learning.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-sky-500 text-white p-3 rounded-xl mr-6 mt-1 shadow-lg">
+                                <i class="fas fa-file-invoice text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Regular Assessments</h4>
+                                <p class="text-gray-600 text-sm">Weekly tests and tracking to monitor student growth.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-rose-500 text-white p-3 rounded-xl mr-6 mt-1 shadow-lg">
+                                <i class="fas fa-users text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Small Batch Size</h4>
+                                <p class="text-gray-600 text-sm">Ensuring personalized attention for every single student.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6 text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black mb-4" data-aos="fade-up">Institute <span class="text-primary">Gallery</span></h2>
+            <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Take a look at our learning environment and happy students.</p>
+        </div>
+        <div class="container mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="image-zoom-container shadow-lg h-64 lg:h-80" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/hero.png" class="w-full h-full object-cover" alt="Classroom teaching">
+            </div>
+            <div class="image-zoom-container shadow-lg h-64 lg:h-80" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/images/teaching.png" class="w-full h-full object-cover" alt="Accounts class">
+            </div>
+            <div class="image-zoom-container shadow-lg h-64 lg:h-80" data-aos="fade-up" data-aos-delay="300">
+                <img src="assets/images/studying.png" class="w-full h-full object-cover" alt="Students studying">
+            </div>
+            <div class="image-zoom-container shadow-lg h-64 lg:h-80" data-aos="fade-up" data-aos-delay="100">
+                <img src="assets/images/classroom.png" class="w-full h-full object-cover" alt="Modern classroom">
+            </div>
+            <div class="image-zoom-container shadow-lg h-64 lg:h-80 col-span-1 md:col-span-2" data-aos="fade-up" data-aos-delay="200">
+                <img src="assets/images/hero.png" class="w-full h-full object-cover" alt="Group study">
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Form Section -->
+    <section id="enquire" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="max-w-4xl mx-auto bg-gray-50 rounded-[2.5rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+                <div class="flex-1 bg-primary p-12 text-white flex flex-col justify-center">
+                    <h2 class="text-3xl font-black mb-6">Start Your Success Journey</h2>
+                    <p class="opacity-80 mb-8">Fill the form and we will get back to you within 24 hours with all the course details.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone-alt text-amber-300 mr-4"></i>
+                            <span>+91 9152169332</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-amber-300 mr-4"></i>
+                            <span>contact@kkcommerce.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-amber-300 mr-4"></i>
+                            <span>Sadar Bazar, Agra</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-[1.5] p-12">
+                    <form id="enquiry-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Name</label>
+                                <input type="text" id="name" class="w-full px-5 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="Enter your name" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2">Phone</label>
+                                <input type="tel" id="phone" class="w-full px-5 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="+91 XXXX" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Class / Course</label>
+                            <select id="course" class="w-full px-5 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" required>
+                                <option value="">Select Course</option>
+                                <option value="11th">Class 11 Commerce</option>
+                                <option value="12th">Class 12 Commerce</option>
+                                <option value="bcom">B.Com Coaching</option>
+                                <option value="accounts">Accounts Specialized</option>
+                                <option value="economics">Economics Specialized</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-5 py-3 rounded-xl border border-gray-200 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white font-black py-4 rounded-xl shadow-xl transform active:scale-95 transition-all">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="relative h-[450px] w-full">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3550.054452187654!2d78.0101918!3d27.1544837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3974719f96b34907%3A0xe53be0a98f1a14c3!2sKK%20Commerce%20Classes!5e0!3m2!1sen!2sin!4v1700000000000" 
+            class="absolute top-0 left-0 w-full h-full grayscale hover:grayscale-0 transition-all duration-700 border-none" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-24 pb-12">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <a href="#" class="text-3xl font-black mb-8 block">KK Commerce</a>
+                    <p class="text-gray-400 leading-relaxed mb-6">Agra's most trusted name for quality commerce coaching. We shape futures with dedication and expertise.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/kk.sharma.91521/" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-primary transition-all"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/kksharma802/" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-pink-600 transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/channel/UCHk6DAkVmP-FtQAdv78wcug" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-red-600 transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Quick Links</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#courses" class="hover:text-white transition-colors">Our Courses</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
+                        <li><a href="#enquire" class="hover:text-white transition-colors">Enroll Today</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Contact Info</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1.5 mr-4 text-primary"></i>
+                            <span>Merchant Chamber, Sadar Bazar, Agra Cantt, Agra, UP 282001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-4 text-primary"></i>
+                            <span>+91 9152169332</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fab fa-whatsapp mr-4 text-primary"></i>
+                            <span>+91 9152169332</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Direct Action</h4>
+                    <div class="space-y-4">
+                        <a href="tel:+919152169332" class="block w-full text-center bg-primary py-3 rounded-lg font-bold hover:bg-primary-dark transition-all">Call Now</a>
+                        <a href="https://wa.me/919152169332" class="block w-full text-center bg-emerald-500 py-3 rounded-lg font-bold hover:bg-emerald-600 transition-all">WhatsApp Now</a>
+                        <a href="https://jsdl.in/DT-10TRWM17E5R" class="block w-full text-center border border-white/20 py-3 rounded-lg font-bold hover:bg-white/10 transition-all">Business Listing</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-12 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 KK Commerce Classes Agra. All Rights Reserved. Designed for Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
